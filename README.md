@@ -4,16 +4,37 @@
 
 This project is developed as part of the Prodigy InfoTech Full-Stack Web Development Internship.
 
-### Features
+## Features
 - User Registration
 - User Login
 - Password Hashing using bcrypt
 - JWT Authentication
-- Protected Routes
+- Protected Profile Route
+- MongoDB Atlas Integration
 
-### Tech Stack
+## Tech Stack
 - React
 - Node.js
 - Express.js
 - MongoDB Atlas
-- JWT Authentication
+- Mongoose
+- JWT
+- bcryptjs
+
+## Installation
+
+### Backend
+cd server
+npm install
+npm start
+
+### Frontend
+cd client
+npm install
+npm run dev
+
+## API Endpoints
+
+POST /api/auth/register
+POST /api/auth/login
+GET /api/auth/profile
